@@ -108,7 +108,7 @@ const getServer = async () => {
                             zodType = z.int32();
                             break;
                         case 'array':
-                            zodType = z.array(z.any());
+                            zodType = z.array(z.string());
                             break;
                         case 'object':
                             zodType = z.object(z.any());
